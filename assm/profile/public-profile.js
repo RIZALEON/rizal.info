@@ -371,6 +371,14 @@
       signed: false,
       deviceOnly: true
     };
+    try {
+      if (window.KROG_POST && window.KROG_POST.adaptAndStamp) {
+        var parent = null;
+        var all0 = localComments();
+        for (var i = all0.length - 1; i >= 0; i--) { if (all0[i] && all0[i].id === postId) { parent = all0[i]; break; } }
+        ev = window.KROG_POST.adaptAndStamp(ev, { parent: parent });
+      }
+    } catch (eStamp) {}
     var all = localComments();
     all.push(ev);
     saveLocalComments(all);

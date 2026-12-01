@@ -48,15 +48,20 @@
         var next = load();
         if (next.some(function (e) { return e && e.reply_to === last.id; })) return;
         try {
-          if (window.RSTAMP_VERIFY && window.RSTAMP && last && last.rstamp) ev2.parent_stamp = last.rstamp.hash;
-          if (window.RSTAMP_VERIFY && window.RSTAMP_VERIFY.stampNew && window.RSTAMP) {
-            var writer = "@rdragon@" + ((location.hostname || "").replace(/^www\./, "") || "site");
-            var chain = [];
-            try { chain = JSON.parse(localStorage.getItem("rstamp.chain." + writer) || "[]"); } catch (e2) { chain = []; }
-            ev2.seat = (location.hostname || "").replace(/^www\./, "") || "site";
-            var stamped = window.RSTAMP_VERIFY.stampNew(ev2, writer, "rp1", chain);
-            ev2 = stamped.item;
-            try { localStorage.setItem("rstamp.chain." + writer, JSON.stringify(stamped.chain)); } catch (e3) {}
+          if (window.KROG_POST && window.KROG_POST.adaptAndStamp) {
+            if (last && !last.rstamp) last = window.KROG_POST.adaptAndStamp(last, { writer: "@krog@" + ((location.hostname || "").replace(/^www\./, "") || "site") });
+            ev2 = window.KROG_POST.adaptAndStamp(ev2, { parent: last });
+          } else {
+            if (window.RSTAMP_VERIFY && window.RSTAMP && last && last.rstamp) ev2.parent_stamp = last.rstamp.hash;
+            if (window.RSTAMP_VERIFY && window.RSTAMP_VERIFY.stampNew && window.RSTAMP) {
+              var writer = "@rdragon@" + ((location.hostname || "").replace(/^www\./, "") || "site");
+              var chain = [];
+              try { chain = JSON.parse(localStorage.getItem("rstamp.chain." + writer) || "[]"); } catch (e2) { chain = []; }
+              ev2.seat = (location.hostname || "").replace(/^www\./, "") || "site";
+              var stamped = window.RSTAMP_VERIFY.stampNew(ev2, writer, "rp1", chain);
+              ev2 = stamped.item;
+              try { localStorage.setItem("rstamp.chain." + writer, JSON.stringify(stamped.chain)); } catch (e3) {}
+            }
           }
         } catch (e4) {}
         next.push(ev2);
