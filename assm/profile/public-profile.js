@@ -287,7 +287,7 @@
 
   function commentHtml(c) {
     var local = c.deviceOnly ? '<span class="csp-local-tag">on this device only</span>' : "";
-    return '<div class="csp-c' + (c.deviceOnly ? " csp-local" : "") + '"><div class="csp-dim">' +
+    return '<div class="csp-c' + (c.deviceOnly ? " csp-local" : "") + '" data-cid="' + esc(c.id || "") + '"><div class="csp-dim">' +
       esc(c.by || "guest") + " " + badge(c) + local + " · " + esc(when(c.ts)) +
       "</div><div>" + esc(c.text) + "</div></div>";
   }
