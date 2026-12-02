@@ -1,10 +1,10 @@
 {
  "kind": "web",
  "id": "terraformya-updates",
- "version": "20261030T173649Z",
+ "version": "20261102T092840Z",
  "name": "manifest.json",
- "size": 460,
- "sha256": "ffb6a3058c94a9dd8ff354aea28186d457fd40c364aee4968c5d0cf209871f15",
- "ed25519": "Bf17EDG6RgVqJpiCFqC8bN98XRcbPdWCkF2RwyOXN1AknUwGev5ix6JQI4ipjXuBGLaPdS79WxiyiaFfDG7+Cw==",
+ "size": 1528,
+ "sha256": "81c50107289cf02c1882f9fec055741b980a902ed4bf75631688fa01e2941225",
+ "ed25519": "2VU1XnZPdlfUKzKRox4aY5JF3hdQEFptXqVMNzX8b0JYKF0+w3qi3XKV/OlqguKXiJCu197h+WYqwId3RCCVAQ==",
  "keyId": "e5833fdfbbfe"
 }
