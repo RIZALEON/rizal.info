@@ -292,9 +292,31 @@
       "</div><div>" + esc(c.text) + "</div></div>";
   }
 
+  // RVP (shared RZL video player). Posts with a videoUrl render a <video class="csp-player" controls>; /rdragon-cryptosocial/rplayer.rzl.js
+  // upgrades it in place (native controls remain if the script is missing). Relative media paths resolve against CFG.videoOrigin
+  // (default https://rizal.pw, the master copy) because the 43 MB mp4 lives only there. Only same-origin, rizal.pw and rizal.info https URLs are used.
+  var MEDIA_OK = /^https:\/\/(rizal\.pw|rizal\.info)\//i;
+  function mediaUrl(u) {
+    u = String(u == null ? "" : u).trim();
+    if (!u || !/^[A-Za-z0-9\-._~:\/?#@!$&()*+,;=%]+$/.test(u)) return "";   // no quotes, spaces or control chars
+    if (/^https?:\/\//i.test(u)) return MEDIA_OK.test(u) ? u : "";
+    if (u.charAt(0) !== "/" || u.charAt(1) === "/") return "";
+    var o = String(CFG.videoOrigin || "https://rizal.pw").replace(/\/+$/, "");
+    return MEDIA_OK.test(o + "/") ? o + u : "";
+  }
+  function videoHtml(p) {
+    var src = mediaUrl(p.videoUrl);
+    if (!src) return "";
+    var poster = mediaUrl(p.cover);
+    return '<video class="csp-player" controls preload="metadata" playsinline src="' + esc(src) + '"' +
+      (poster ? ' poster="' + esc(poster) + '"' : "") + "></video>";
+  }
+
   function mediaHtml(p) {
     var h = "";
-    if (p.cover) h += '<div class="csp-img" style="background-image:url(\'' + esc(p.cover) + "')\"></div>";
+    var v = videoHtml(p);
+    if (v) h += v;
+    else if (p.cover) h += '<div class="csp-img" style="background-image:url(\'' + esc(p.cover) + "')\"></div>";
     (p.media || []).forEach(function (m) {
       if (m && m.src && (m.type === "image" || !m.type)) {
         h += '<div class="csp-img" style="background-image:url(\'' + esc(m.src) + "')\"></div>";
