@@ -1,0 +1,15 @@
+{
+ "approval": "command (typed `rtor sign item 803c84e9` in BUNI on 17e, RZL111682 first, no Face ID)",
+ "id": "rtor-feed",
+ "keyId": "7c843e232d28",
+ "kind": "feed",
+ "label": "ASSM GHOSTMACHINE @chaserizal INDIGHOST KEY RZL111682",
+ "name": "feed-recut-DRAFT-20261210-8.json",
+ "note": "Step 8 signed by Chase typed command; published on Chase GO 2026-12-10. Feed bytes exact as signed (version field inside file remains 20261210-8-DRAFT). rizal.info had no prior feed sidecar (created 2026-12-10).",
+ "published": true,
+ "rootP256": "MEYCIQDMkvRjx0ndhaAWcy2TdrQ8DBQKa10XGFKfUvICCtQLJQIhAIDnL73yJ75tvsfTjtcHCEqSLIIA6PsaIlQNRcDvY+Aj",
+ "sha256": "803c84e9cb6ce9e57b90bcbe3089debbac620d9e435af99a7ef374b741c461e4",
+ "signedAt": "2026-12-11T00:22:49Z",
+ "size": 54177,
+ "version": "20261210-8-DRAFT"
+}
