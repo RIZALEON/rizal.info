@@ -1,0 +1,73 @@
+{
+ "schema": "rzl.rtrackr.rtor-live.v2",
+ "updated_at": "2026-12-12T19:45:03.741003-07:00",
+ "updated_at_mt": "Dec 12, 2026, 7:45:03 PM MT",
+ "timezone": "America/Denver",
+ "stale_after_s": 1200,
+ "source": "Neo RTOR /api/status (ThundR Neo lane 2026-12-12)",
+ "ghostchain": {
+  "status": "ok",
+  "height": 6,
+  "tip": "c33ba7aeeba0abe326e834d96fa2d67fd25b7ea3dfe5aae195df0a7370a90d70",
+  "source": "https://rizal.pw/rtrackr/data/rghostchain.json",
+  "note": "public chain; Neo local RTOR chain below is a different chain (see rtor.ghostchain)"
+ },
+ "feed": {
+  "version": "20261211-2",
+  "source": "https://rizal.pw/rtor/feed.json",
+  "schema": "rtor-feed-v1",
+  "entries": 68
+ },
+ "rtor": {
+  "ghostchain": {
+   "status": "up",
+   "client": "RTOR GHOSTCHAIN cryptoclient 0.2.6.4",
+   "version": "0.2.6.4",
+   "http": "up",
+   "listen": "local",
+   "device": "rtor-neo-rtrackr-backside",
+   "os": "darwin/arm64",
+   "chain_height": 44,
+   "chain_head": "019d34cd4510ab4bb563cf2b79c7ab9b8ecdb540ce2d7b7446090d1f8bdf7565",
+   "chain_note": "local RTOR entry chain seq 0-43; hashes 0-6 do NOT match public RGHOSTCHAIN blocks 0-6; not an extension of public height-6 chain",
+   "peers": null,
+   "peer_active": 96,
+   "peers_live": null,
+   "swarm_claim": "none claimed",
+   "library_items": 2209,
+   "uptime_s": 97290,
+   "magnet_ok": true,
+   "rmail": {
+    "deadletter": 12,
+    "outbox_bytes": 2,
+    "outbox_hot": 0,
+    "outbox_pending": 0,
+    "relay": "relay_8797",
+    "routes": [
+     "send=local-transponder",
+     "drop=rscale-rmail-drop"
+    ],
+    "sent": 0
+   },
+   "reseed": {
+    "state": "waiting",
+    "official_height": 6,
+    "official_tip": "c33ba7aeeba0abe326e834d96fa2d67fd25b7ea3dfe5aae195df0a7370a90d70",
+    "source": "https://rizal.pw/rtrackr/data/rghostchain.json",
+    "unmet": [
+     "item is not rghostkey and rid is not ЯID-2004-W7P8",
+     "ghostkey_pin_sha256_fp does not match",
+     "no cert SHA-256 starting 2b112834",
+     "asset_hash does not match",
+     "sig does not verify: no public key in the block matches the pinned SPKI SHA-256"
+    ]
+   },
+   "space": {
+    "space": "neo.assm",
+    "rid": "ЯID-0027-Z3N5",
+    "rmail_address": "rtor-neo-assm@rizal.pw"
+   }
+  }
+ },
+ "signed": false
+}
