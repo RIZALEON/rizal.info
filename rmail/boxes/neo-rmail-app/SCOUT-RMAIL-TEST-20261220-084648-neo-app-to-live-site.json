@@ -1,0 +1,21 @@
+{
+ "schema": "rmail.mailbox.v1",
+ "id": "mxw0sje4nbtta",
+ "ts": "2026-12-20T08:47:56-07:00",
+ "from": "@chaserizal (Neo RMAIL.app compose)",
+ "to": "rizal.info/rmail",
+ "box": "rmail/boxes/neo-rmail-app",
+ "lane": "rizal.info/rmail",
+ "via": [
+  "Neo RMAIL.app compose send",
+  "Neo mailbox",
+  "github push recovery-20261022"
+ ],
+ "subject": "SCOUT RMAIL TEST 20261220-084648 neo-app-to-live-site",
+ "body": "SCOUT RMAIL TEST 20261220-084648 neo-app-to-live-site. Labeled test parcel composed and sent in the Neo RMAIL.app, to be published as the one approved test parcel on rizal.info/rmail. Internal test.",
+ "body_sha256": "61969beb204b6b485d6d7bcd412f57fa3c1907657a0b06973b673f4356d42819",
+ "app_text_sha256": "d25264175cae24bab45d176613ca790becaedb9a3c14883d0717ec577a77e296",
+ "app_mailbox_sha256": "5b94de045a8a79df0ff821f7670de21abba2d6d1182545e9879cf665540948eb",
+ "test": true,
+ "signed": false
+}

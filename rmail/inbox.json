@@ -1,10 +1,13 @@
 {
  "lane": "rmail",
  "site": "rizal.info",
- "updated": "2026-12-19T22:07-07:00",
+ "updated": "2026-12-20T08:49-07:00",
  "boxes": {
   "thundr-vm": [
    "boxes/thundr-vm/RMAIL-TEST-20261219-2207.json"
+  ],
+  "neo-rmail-app": [
+   "boxes/neo-rmail-app/SCOUT-RMAIL-TEST-20261220-084648-neo-app-to-live-site.json"
   ]
  },
  "seats": [
