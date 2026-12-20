@@ -1,4 +1,3 @@
 # KROG TRANSCRIPT — rizal.info
 
-Integrated on Chase's order 2026-12-19. 88 entries generated 2026-12-19T21:38:09-07:00.
-Sources: RTRANSCRYPT-KROG.jsonl + MUSE-FEED.jsonl merged deduped. Refresh by regenerating transcript.json + index.html from the two source files.
+Auto-fed every 15 minutes when RTRANSCRYPT-KROG.jsonl / MUSE-FEED.jsonl change (build_bundle.py + GitHub connector push to serving branch recovery-20261022). 102 entries generated 2026-12-19T22:25:19-07:00.
