@@ -1,0 +1,17 @@
+{
+ "schema": "rmail.mailbox.v1",
+ "id": "rmail-test-20261219-2207-rizal-info",
+ "ts": "2026-12-19T22:07-07:00",
+ "from": "krog@rizal.info",
+ "to": "thundr-vm",
+ "box": "rmail/boxes/thundr-vm",
+ "lane": "rizal.info/rmail",
+ "via": [
+  "github-connector push recovery-20261022",
+  "github-pages pull rizal.info"
+ ],
+ "subject": "RMAIL both-ways delivery test — rizal.info",
+ "body": "@krog ThundR RMAIL both-ways delivery test through rizal.info path — seat push via GitHub connector to serving branch, pull back from live site, hash verified. discord.gg/JUWNDF2Nfn",
+ "body_sha256": "ec80d5951473191c47898e9e4e5f13938c5e272725f3878ed3300d5d60f8670c",
+ "signed": false
+}
