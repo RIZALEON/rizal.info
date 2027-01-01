@@ -16,6 +16,9 @@
       "boxes/ghost-rizal-pw/SCOUT-RMAIL-RIZALPW-TEST-17e-20261220-092113-17e-to-neo.json",
       "boxes/ghost-rizal-pw/SCOUT-RMAIL-RIZALPW-TEST-pixel-20261220-092113-pixel-to-neo.json",
       "boxes/ghost-rizal-pw/SCOUT-RMAIL-RIZALPW-TEST-moto-20261220-092113-moto-to-neo.json"
+    ],
+    "17e-rdragon": [
+      "boxes/17e-rdragon/gizmo-verify-20270101-103436.json"
     ]
   },
   "seats": [
@@ -35,7 +38,7 @@
   ],
   "sync_marker_sha256": "c4d5cf9aba3ee6ff97b2d96915135e9ee70aab0274e08c6fdfbbb6b78cc5c0a8",
   "signed": false,
-  "previous_updated": "2026-12-20T08:49-07:00",
+  "previous_updated": "2027-01-01T10:34-07:00",
   "shared_inbox": {
     "addresses": [
       "ghost@rizal.pw",
