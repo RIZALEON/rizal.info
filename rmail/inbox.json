@@ -1,23 +1,49 @@
 {
- "lane": "rmail",
- "site": "rizal.info",
- "updated": "2026-12-20T08:49-07:00",
- "boxes": {
-  "thundr-vm": [
-   "boxes/thundr-vm/RMAIL-TEST-20261219-2207.json"
+  "lane": "rmail",
+  "site": "rizal.info",
+  "updated": "2027-01-01T10:34-07:00",
+  "boxes": {
+    "thundr-vm": [
+      "boxes/thundr-vm/RMAIL-TEST-20261219-2207.json"
+    ],
+    "neo-rmail-app": [
+      "boxes/neo-rmail-app/SCOUT-RMAIL-TEST-20261220-084648-neo-app-to-live-site.json",
+      "boxes/neo-rmail-app/SCOUT-RMAIL-RIZALPW-TEST-17e-20261220-092113-neo-to-17e.json",
+      "boxes/neo-rmail-app/SCOUT-RMAIL-RIZALPW-TEST-pixel-20261220-092113-neo-to-pixel.json",
+      "boxes/neo-rmail-app/SCOUT-RMAIL-RIZALPW-TEST-moto-20261220-092113-neo-to-moto.json"
+    ],
+    "ghost-rizal-pw": [
+      "boxes/ghost-rizal-pw/SCOUT-RMAIL-RIZALPW-TEST-17e-20261220-092113-17e-to-neo.json",
+      "boxes/ghost-rizal-pw/SCOUT-RMAIL-RIZALPW-TEST-pixel-20261220-092113-pixel-to-neo.json",
+      "boxes/ghost-rizal-pw/SCOUT-RMAIL-RIZALPW-TEST-moto-20261220-092113-moto-to-neo.json"
+    ]
+  },
+  "seats": [
+    "neo",
+    "neo-rvm-lab",
+    "pixel3a ubuntu-touch rmail",
+    "pixel-rvm",
+    "moto g 5g rmail",
+    "moto-rvm-a64",
+    "iphone17e rcode/rdragon/renjin",
+    "17e-rvm-lab",
+    "ipad",
+    "wusa",
+    "drive rklowd",
+    "moto.renjin marker 15",
+    "iphone17e rcode 42.9.45"
   ],
-  "neo-rmail-app": [
-   "boxes/neo-rmail-app/SCOUT-RMAIL-TEST-20261220-084648-neo-app-to-live-site.json"
-  ]
- },
- "seats": [
-  "neo",
-  "moto.renjin marker 15",
-  "iphone17e rcode 42.9.45",
-  "drive rklowd",
-  "thundr-vm",
-  "meta spaces"
- ],
- "sync_marker_sha256": "c4d5cf9aba3ee6ff97b2d96915135e9ee70aab0274e08c6fdfbbb6b78cc5c0a8",
- "signed": false
+  "sync_marker_sha256": "c4d5cf9aba3ee6ff97b2d96915135e9ee70aab0274e08c6fdfbbb6b78cc5c0a8",
+  "signed": false,
+  "previous_updated": "2026-12-20T08:49-07:00",
+  "shared_inbox": {
+    "addresses": [
+      "ghost@rizal.pw",
+      "@chaserizal"
+    ],
+    "canonical": "ghost@rizal.pw",
+    "box": "boxes/ghost-rizal-pw",
+    "source": "rdragon-cryptosocial/rmail-mailboxes.json: @chaserizal and ghost@rizal.pw are one person and share one inbox"
+  },
+  "drop_pickup_seats_count": 26
 }
