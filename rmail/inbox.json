@@ -1,7 +1,7 @@
 {
   "lane": "rmail",
   "site": "rizal.info",
-  "updated": "2027-01-01T10:34-07:00",
+  "updated": "2027-01-01T17:24-07:00",
   "boxes": {
     "thundr-vm": [
       "boxes/thundr-vm/RMAIL-TEST-20261219-2207.json"
@@ -18,7 +18,8 @@
       "boxes/ghost-rizal-pw/SCOUT-RMAIL-RIZALPW-TEST-moto-20261220-092113-moto-to-neo.json"
     ],
     "17e-rdragon": [
-      "boxes/17e-rdragon/gizmo-verify-20270101-103436.json"
+      "boxes/17e-rdragon/gizmo-verify-20270101-103436.json",
+      "boxes/17e-rdragon/mydoi8lv1cajffy.json"
     ]
   },
   "seats": [
